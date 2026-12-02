@@ -1,0 +1,260 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "background": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.palette.white}",
+        "$description": "Fondo base"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.50}",
+        "$description": "Superficies suaves"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.900}",
+        "$description": "Texto principal"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.600}",
+        "$description": "Texto secundario habitual"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{color.palette.orange.700}",
+        "$description": "Texto acentuado, no texto secundario general"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.500}",
+        "$description": "Texto inactivo; contraste y legibilidad por componente pendientes"
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.palette.indigo.600}",
+        "$description": "Acción primaria"
+      },
+      "on-primary": {
+        "$type": "color",
+        "$value": "{color.palette.white}",
+        "$description": "Texto sobre acción primaria"
+      }
+    },
+    "accent": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.palette.orange.400}",
+        "$description": "Acento expresivo"
+      },
+      "on-default": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.900}",
+        "$description": "Texto sobre acento naranja"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.100}",
+        "$description": "Divisores y bordes decorativos"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.400}",
+        "$description": "Contenedores y bordes no esenciales"
+      },
+      "control": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.500}",
+        "$description": "Bordes que identifican campos y controles"
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "{color.palette.indigo.600}",
+        "$description": "Indicador de foco, sujeto a validación de implementación"
+      }
+    },
+    "surface": {
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.palette.neutral.200}",
+        "$description": "Superficie inactiva"
+      }
+    },
+    "feedback": {
+      "success": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.91764706,
+              0.96470588,
+              0.9372549
+            ],
+            "hex": "#EAF6EF"
+          },
+          "$description": "Fondo suave para mensajes de estado."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.15686275,
+              0.4627451,
+              0.3254902
+            ],
+            "hex": "#287653"
+          },
+          "$description": "Color sólido de énfasis para este estado; comprobar el color de contenido según el componente."
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.12156863,
+              0.38431373,
+              0.27843137
+            ],
+            "hex": "#1F6247"
+          },
+          "$description": "Texto e iconos sobre el fondo suave del mismo estado."
+        }
+      },
+      "warning": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.95294118,
+              0.86666667
+            ],
+            "hex": "#FFF3DD"
+          },
+          "$description": "Fondo suave para mensajes de estado."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.90980392,
+              0.71372549,
+              0.29019608
+            ],
+            "hex": "#E8B64A"
+          },
+          "$description": "Color sólido de énfasis para este estado; comprobar el color de contenido según el componente."
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6,
+              0.38431373,
+              0.10196078
+            ],
+            "hex": "#99621A"
+          },
+          "$description": "Texto e iconos sobre el fondo suave del mismo estado."
+        }
+      },
+      "error": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.94117647,
+              0.94901961
+            ],
+            "hex": "#FFF0F2"
+          },
+          "$description": "Fondo suave para mensajes de estado."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.72156863,
+              0.24705882,
+              0.33333333
+            ],
+            "hex": "#B83F55"
+          },
+          "$description": "Color sólido de énfasis para este estado; comprobar el color de contenido según el componente."
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.61960784,
+              0.17647059,
+              0.2627451
+            ],
+            "hex": "#9E2D43"
+          },
+          "$description": "Texto e iconos sobre el fondo suave del mismo estado."
+        }
+      },
+      "info": {
+        "background": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.91764706,
+              0.95294118,
+              0.98823529
+            ],
+            "hex": "#EAF3FC"
+          },
+          "$description": "Fondo suave para mensajes de estado."
+        },
+        "solid": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.14117647,
+              0.41568627,
+              0.64705882
+            ],
+            "hex": "#246AA5"
+          },
+          "$description": "Color sólido de énfasis para este estado; comprobar el color de contenido según el componente."
+        },
+        "text": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.11372549,
+              0.3372549,
+              0.54117647
+            ],
+            "hex": "#1D568A"
+          },
+          "$description": "Texto e iconos sobre el fondo suave del mismo estado."
+        }
+      }
+    }
+  }
+}
