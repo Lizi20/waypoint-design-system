@@ -1,0 +1,42 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "breakpoint": {
+    "medium": {
+      "$type": "dimension",
+      "$value": {
+        "value": 600,
+        "unit": "px"
+      },
+      "$description": "Límite inferior del rango Medium; Compact tiene ancho menor a 600 px"
+    },
+    "expanded": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1024,
+        "unit": "px"
+      },
+      "$description": "Límite inferior del rango Expanded; Medium comprende 600–1023 px"
+    }
+  },
+  "layout": {
+    "page": {
+      "padding": {
+        "compact": {
+          "$type": "dimension",
+          "$value": "{spacing.16}",
+          "$description": "Padding horizontal inicial de página para <600 px"
+        },
+        "medium": {
+          "$type": "dimension",
+          "$value": "{spacing.24}",
+          "$description": "Padding horizontal inicial para 600–1023 px"
+        },
+        "expanded": {
+          "$type": "dimension",
+          "$value": "{spacing.32}",
+          "$description": "Padding horizontal inicial para >=1024 px"
+        }
+      }
+    }
+  }
+}

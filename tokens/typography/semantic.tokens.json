@@ -1,0 +1,101 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "typography": {
+    "display": {
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.32}",
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.25
+        },
+        "$description": "Título destacado; uso excepcional. Tamaño 32px, interlineado 40px (multiplicador DTCG: 40/32), peso 700."
+      }
+    },
+    "heading": {
+      "page": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.24}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.3333333333333333
+        },
+        "$description": "Título principal de una pantalla. Tamaño 24px, interlineado 32px (multiplicador DTCG: 32/24), peso 600."
+      },
+      "section": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.20}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.4
+        },
+        "$description": "Encabezado de sección. Tamaño 20px, interlineado 28px (multiplicador DTCG: 28/20), peso 600."
+      },
+      "subsection": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.18}",
+          "fontWeight": "{font.weight.semibold}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.3333333333333333
+        },
+        "$description": "Encabezado de subsección. Tamaño 18px, interlineado 24px (multiplicador DTCG: 24/18), peso 600."
+      }
+    },
+    "body": {
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.16}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.5
+        },
+        "$description": "Texto de lectura principal. Tamaño 16px, interlineado 24px (multiplicador DTCG: 24/16), peso 400."
+      },
+      "small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.14}",
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.4285714285714286
+        },
+        "$description": "Texto compacto y auxiliar. Tamaño 14px, interlineado 20px (multiplicador DTCG: 20/14), peso 400."
+      }
+    },
+    "label": {
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": "{font.size.14}",
+          "fontWeight": "{font.weight.medium}",
+          "letterSpacing": "{font.letter-spacing.none}",
+          "lineHeight": 1.4285714285714286
+        },
+        "$description": "Etiquetas, botones y controles. Tamaño 14px, interlineado 20px (multiplicador DTCG: 20/14), peso 500."
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{font.size.12}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": "{font.letter-spacing.none}",
+        "lineHeight": 1.3333333333333333
+      },
+      "$description": "Metadatos no esenciales. Tamaño 12px, interlineado 16px (multiplicador DTCG: 16/12), peso 400."
+    }
+  }
+}
